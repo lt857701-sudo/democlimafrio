@@ -1,0 +1,6 @@
+{
+  "name": "ClimaFrio Refrigeração e Climatização",
+  "description": "Instalação, limpeza e manutenção de ar-condicionado em São Gonçalo. Conheça a ClimaFrio e solicite seu orçamento pelo WhatsApp!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

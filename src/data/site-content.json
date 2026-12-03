@@ -1,0 +1,147 @@
+{
+  "company": {
+    "name": "ClimaFrio Refrigeração e Climatização",
+    "shortName": "CLIMAFRIO",
+    "subtitle": "São Gonçalo · RJ",
+    "tagline": "Conforto, cuidado e qualidade em cada serviço.",
+    "addressLine1": "Av. Alzira Vargas, 2008",
+    "addressLine2": "Pacheco — São Gonçalo/RJ",
+    "cep": "CEP: 24736-190",
+    "location": "São Gonçalo — RJ",
+    "whatsappNumber": "5521999187855",
+    "whatsappDisplay": "(21) 99918-7855",
+    "instagramHandle": "@climafrioref",
+    "instagramUrl": "https://www.instagram.com/climafrioref/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=ClimaFrio+Refrigeracao+e+Climatizacao+Av+Alzira+Vargas+2008+Pacheco+Sao+Goncalo+RJ",
+    "googleRating": "5,0"
+  },
+  "images": {
+    "hero": "/images/hero-climatizacao.jpg",
+    "instalacao": "/images/instalacao-ar.jpg",
+    "limpeza": "/images/limpeza-ar.jpg",
+    "manutencao": "/images/manutencao-ar.jpg",
+    "refrigeracao": "/images/refrigeracao-geral.jpg",
+    "sobre": "/images/sobre-climafrio.jpg"
+  },
+  "navigation": [
+    { "href": "#inicio", "label": "Início" },
+    { "href": "#servicos", "label": "Serviços" },
+    { "href": "#sobre", "label": "Sobre nós" },
+    { "href": "#diferenciais", "label": "Diferenciais" },
+    { "href": "#avaliacoes", "label": "Avaliações" },
+    { "href": "#contato", "label": "Contato" }
+  ],
+  "trustIndicators": [
+    { "icon": "location_on", "label": "Atendimento em São Gonçalo – RJ" },
+    { "icon": "handyman", "label": "Acabamento cuidadoso" },
+    { "icon": "cleaning_services", "label": "Organização e limpeza" },
+    { "icon": "payments", "label": "Pix, débito e crédito" }
+  ],
+  "services": [
+    {
+      "id": "instalacao-ar",
+      "contactOption": "Instalação de ar-condicionado",
+      "icon": "ac_unit",
+      "title": "Instalação de ar-condicionado",
+      "description": "Instalação de aparelhos de ar-condicionado com atenção ao posicionamento, acabamento e funcionamento. Uma execução cuidadosa faz toda a diferença no resultado.",
+      "image": "/images/instalacao-ar.jpg",
+      "imageAlt": "Aparelho de ar-condicionado split instalado com acabamento limpo em ambiente residencial",
+      "whatsappMessage": "Olá, ClimaFrio! Gostaria de solicitar um orçamento para instalação de ar-condicionado."
+    },
+    {
+      "id": "limpeza-higienizacao",
+      "contactOption": "Limpeza e higienização",
+      "icon": "cleaning_services",
+      "title": "Limpeza e higienização",
+      "description": "Cuide do seu aparelho com serviços de limpeza e higienização. Mais atenção à conservação do equipamento e ao ambiente em que você vive ou trabalha.",
+      "image": "/images/limpeza-ar.jpg",
+      "imageAlt": "Técnico realizando limpeza e higienização completa em aparelho de ar-condicionado split",
+      "whatsappMessage": "Olá, ClimaFrio! Gostaria de agendar uma limpeza e higienização de ar-condicionado."
+    },
+    {
+      "id": "manutencao-reparos",
+      "contactOption": "Manutenção e reparos",
+      "icon": "build",
+      "title": "Manutenção e reparos",
+      "description": "Seu ar-condicionado não está funcionando como deveria? Realizamos manutenção e avaliação de problemas para identificar a necessidade de ajustes ou reparos.",
+      "image": "/images/manutencao-ar.jpg",
+      "imageAlt": "Especialista realizando manutenção técnica e verificação de pressão em unidade condensadora",
+      "whatsappMessage": "Olá, ClimaFrio! Preciso de avaliação para manutenção e reparo de ar-condicionado."
+    },
+    {
+      "id": "refrigeracao",
+      "contactOption": "Refrigeração",
+      "icon": "kitchen",
+      "title": "Refrigeração",
+      "description": "Também atendemos algumas necessidades relacionadas à refrigeração, incluindo determinados modelos de geladeiras e bebedouros. Consulte a disponibilidade para seu equipamento.",
+      "image": "/images/refrigeracao-geral.jpg",
+      "imageAlt": "Técnico inspecionando geladeira e bebedouro em atendimento de refrigeração",
+      "whatsappMessage": "Olá, ClimaFrio! Gostaria de consultar disponibilidade de atendimento para refrigeração (geladeira ou bebedouro)."
+    }
+  ],
+  "differentials": [
+    {
+      "icon": "architecture",
+      "title": "Acabamento cuidadoso",
+      "description": "Atenção aos detalhes durante a instalação e execução dos serviços."
+    },
+    {
+      "icon": "cleaning_services",
+      "title": "Organização e limpeza",
+      "description": "Cuidado com o espaço do cliente durante e após o atendimento."
+    },
+    {
+      "icon": "schedule",
+      "title": "Pontualidade e compromisso",
+      "description": "Respeito ao cliente e aos horários combinados."
+    },
+    {
+      "icon": "handshake",
+      "title": "Atendimento atencioso",
+      "description": "Orientação e atenção às necessidades de cada pessoa."
+    },
+    {
+      "icon": "engineering",
+      "title": "Conhecimento técnico",
+      "description": "Atenção aos procedimentos e ao funcionamento dos equipamentos."
+    },
+    {
+      "icon": "verified",
+      "title": "Qualidade no atendimento",
+      "description": "Nosso objetivo é que você fique satisfeito não apenas com o resultado, mas também com toda a experiência."
+    }
+  ],
+  "reviewHighlights": [
+    "Capricho na execução dos serviços.",
+    "Acabamento de qualidade.",
+    "Pontualidade.",
+    "Educação e atenção.",
+    "Organização e limpeza após o trabalho."
+  ],
+  "faqs": [
+    {
+      "question": "A ClimaFrio realiza instalação de ar-condicionado?",
+      "answer": "Sim. A empresa trabalha com instalação de aparelhos de ar-condicionado."
+    },
+    {
+      "question": "Vocês fazem limpeza de ar-condicionado?",
+      "answer": "Sim. A empresa oferece serviços de limpeza e higienização, incluindo aparelhos split."
+    },
+    {
+      "question": "Também realizam manutenção?",
+      "answer": "Sim. A ClimaFrio oferece manutenção geral e avaliação de problemas em equipamentos de climatização."
+    },
+    {
+      "question": "Vocês consertam geladeiras?",
+      "answer": "A empresa informa atendimento a alguns tipos de geladeiras. Entre em contato para confirmar se seu modelo pode ser atendido."
+    },
+    {
+      "question": "Quais formas de pagamento são aceitas?",
+      "answer": "As informações públicas da empresa indicam aceitação de Pix e cartões de débito e crédito. Confirme as condições no momento do orçamento."
+    },
+    {
+      "question": "Como solicitar um orçamento?",
+      "answer": "Entre em contato pelo WhatsApp, informe qual serviço precisa e, se possível, envie uma foto do equipamento e do local da instalação."
+    }
+  ]
+}
